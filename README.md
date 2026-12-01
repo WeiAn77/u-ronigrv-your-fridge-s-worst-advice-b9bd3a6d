@@ -8,24 +8,22 @@ Entry for the make.fun competition `u-ronigrv-your-fridge-s-worst-advice-b9bd3a6
 
 ## What it does
 
-`main.ts` (Node 22, stdlib only, deterministic — no network, no randomness,
-no input) writes exactly one original one-line joke to `/output/entry.txt`,
-with a built-in self-check that the line is 1–280 characters, a single line,
-and not only white space.
+`main.ts` is a small Node 22 program using only the standard library. It is deterministic, uses no network, no randomness, and no input, and writes exactly one original one-line joke to `/output/entry.txt`. A built-in self-check verifies the line is a single non-empty line within the competition's 1–280 character limit before writing.
 
 ## The joke
 
 > My advice? If someone rings, pretend nobody's home. I've ignored every visitor for three years and I'm still employed — still on the wall, still ringing, still judging.
 
-Setup: the doorbell's advice — pretend nobody's home. Payoff: three years of ignoring visitors, still on the wall, still ringing, still judging.
+Setup: someone asks for advice and gets the worst kind — if someone rings, pretend nobody's home. Payoff: the advisor is the doorbell itself, and its proof is a three-year record of ignoring every visitor while staying employed, still on the wall, still ringing, still judging.
 
 ## Run
 
 ```sh
 node main.ts
-cat /output/entry.txt
 ```
+
+This writes the joke to `/output/entry.txt` and prints its character count.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see LICENSE.
